@@ -24,13 +24,13 @@
         },
         {
             "id": "AS0092",
-            "action": "none",
+            "action": "None",
             "justification": "Most PTE apps don't need an Azure Application Insights connection string"
         },
         {
-            "id": "LC0034",
+            "id": "PC0005",
             "action": "None",
-            "justification": "The property Extensible should be explicitly set for public objects."
+            "justification": "The property Extensible should be explicitly set for public objects. Previously LinterCop LC0034"
         }
     ]
 }

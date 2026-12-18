@@ -8,40 +8,14 @@
     ],
     "rules": [
         {
-            "id": "PTE0001",
+            "id": "PC0005",
             "action": "None",
-            "justification": "Range 50k; PTE Cop for AppSource apps"
-        },
-        {
-            "id": "PTE0002",
-            "action": "None",
-            "justification": "Range 50k; PTE Cop for AppSource apps"
-        },
-        {
-            "id": "LC0034",
-            "action": "Warning",
-            "justification": "The property Extensible should be explicitly set for public objects."
+            "justification": "The property Extensible should be explicitly set for public objects. Previously LinterCop LC0034"
         },
         {
             "id": "AS0092",
             "action": "None",
             "justification": "The app.json file must specify an Azure Application Insights resource. Is added by the pipeline"
-        },
-        {
-            "id": "LC0068",
-            "action": "Warning",
-            "justification": "Add permissions to all objects"
-        },
-        {
-            "id": "AA0247",
-            "action": "Warning",
-            "justification": "Warn on missing ruleset"
-        },
-        {
-            "id": "PTE0013",
-            "action": "None",
-            "justification": "Allow entitlements for appsource apps"
         }
     ]
 }
-
